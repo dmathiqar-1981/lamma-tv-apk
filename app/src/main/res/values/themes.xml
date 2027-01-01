@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.LammaTV" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">#040914</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>
